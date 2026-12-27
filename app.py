@@ -168,7 +168,7 @@ def load_samples():
 def seller_page():
     st.title("📦 ParcelReady")
     st.write("Check the order before the parcel leaves. Customers pay nothing upfront.")
-    base = st.sidebar.text_input("App address (used in customer links)", "http://localhost:8501")
+    base = st.sidebar.text_input("App address (used in customer links)", "https://parcelready.streamlit.app/")
     if st.sidebar.button("Load sample orders"):
         load_samples()
     if st.sidebar.button("Clear all orders"):
